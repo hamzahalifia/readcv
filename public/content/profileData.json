@@ -1,0 +1,718 @@
+{
+  "general": {
+    "profilePhoto": "/content/media/profilePhoto.jpg",
+    "username": "hamzahalifia",
+    "displayName": "Alifia Hamzah",
+    "profession": "UI/UX Designer",
+    "location": "Indonesia",
+    "pronouns": "He/Him",
+    "byline": "UI/UX Designer in Indonesia, He/Him",
+    "website": "www.hamzahdesign.site",
+    "websiteURL": "http://laminas.framer.ai",
+    "about": "A designer who focuses on the functionality of a product!",
+    "status": {
+      "text": "Open for project!",
+      "emoji": "🤩",
+      "timestamp": "2023-10-30T02:44:41.241Z"
+    },
+    "sectionOrder": null
+  },
+  "projects": [
+    {
+      "id": "wZAVVOTeUC6u2tPrtXGl",
+      "year": "2024",
+      "heading": "wzard website at PT Wzard Education Technology",
+      "url": "http://wzard.co",
+      "collaborators": [],
+      "description": "",
+      "attachments": [],
+      "type": "project",
+      "title": "wzard website",
+      "company": "PT Wzard Education Technology"
+    },
+    {
+      "id": "y73CLkHfG9Ve7ekkFanO",
+      "year": "2023",
+      "heading": "ampd Intelligence at ampd",
+      "url": "https://www.ampd.io/ampd-intelligence",
+      "collaborators": [],
+      "description": "",
+      "attachments": [],
+      "type": "project",
+      "title": "ampd Intelligence",
+      "company": "ampd"
+    },
+    {
+      "id": "eypyXsUoiyD2Wrb2rxVY",
+      "year": "2023",
+      "heading": "Redesign Kangamoon Landingpage at Kangamoon Project",
+      "url": "https://kangamoon.com/",
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "project",
+      "title": "Redesign Kangamoon Landingpage",
+      "company": "Kangamoon Project"
+    },
+    {
+      "id": "FumKIs6xPy8E0eaYbNQa",
+      "year": "2023",
+      "heading": "Garden Villa Landing Page at Arumaya Residence",
+      "url": "https://astralandindonesia.co.id/en/project/arumaya-residences",
+      "collaborators": [],
+      "description": "",
+      "attachments": [],
+      "type": "project",
+      "title": "Garden Villa Landing Page",
+      "company": "Arumaya Residence"
+    },
+    {
+      "id": "5AU5Yr51PgMTcaUPUIFY",
+      "year": "2023",
+      "heading": "Landing Page Design at Rumah Print Sublim",
+      "url": "http://rumahprintsublim.id",
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "project",
+      "title": "Landing Page Design",
+      "company": "Rumah Print Sublim"
+    },
+    {
+      "id": "d489YasKLjuflDrqNmcx",
+      "year": "2022",
+      "heading": "Digital Agency Website at MTLAB By Teknologi Mudah Terhubung",
+      "url": "http://mtlab.id",
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "project",
+      "title": "Digital Agency Website",
+      "company": "MTLAB By Teknologi Mudah Terhubung"
+    },
+    {
+      "id": "k4s5Ug26Iy1tsGxEUgYk",
+      "year": "2022",
+      "heading": "OneEV Mobile Apps at PT. Andalan Transportasi Mandiri",
+      "url": null,
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "project",
+      "title": "OneEV Mobile Apps",
+      "company": "PT. Andalan Transportasi Mandiri"
+    },
+    {
+      "id": "23r3UiWxlhZ0H7Vi4IDj",
+      "year": "2021",
+      "heading": "UCSI Food Order Meal Apps",
+      "url": null,
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "project",
+      "title": "UCSI Food Order Meal Apps",
+      "company": null
+    }
+  ],
+  "sideProjects": [
+    {
+      "id": "l7Uzl5hQlCfrUCMxb7Kl",
+      "year": "2023",
+      "heading": "Practice at Framer Indonesia",
+      "url": "https://practice.framer.wiki/",
+      "collaborators": [],
+      "description": "Practice is where someone takes on a challenge to create a website with Framer, there is a task in each challenge for the challenger to complete.",
+      "attachments": [],
+      "type": "sideProject",
+      "title": "Practice",
+      "company": "Framer Indonesia"
+    }
+  ],
+  "exhibitions": [],
+  "talks": [
+    {
+      "id": "JaMwB16mgCICSTRNhHyY",
+      "year": "2023",
+      "heading": "Road to Framer Meetup Indonesia 2023 at Framer Campus X ESD Laboratory",
+      "url": "http://linkedin.com/company/esd-laboratory/",
+      "collaborators": [],
+      "description": "Introduce about the community as well as the big events that will take place and hold challenges using Framer.",
+      "attachments": [],
+      "type": "talk",
+      "title": "Road to Framer Meetup Indonesia 2023",
+      "event": "Framer Campus X ESD Laboratory",
+      "location": "Bandung, Indonesia"
+    },
+    {
+      "id": "PA388JQIy8m0XbmKShMK",
+      "year": "2023",
+      "heading": "What is Framer at Framer Indonesia",
+      "url": "http://framerina.org",
+      "collaborators": [],
+      "description": "I held an Instagram live through @framerinaorg account and talked about framers from a UI/UX Designer point of view.",
+      "attachments": [],
+      "type": "talk",
+      "title": "What is Framer",
+      "event": "Framer Indonesia",
+      "location": "Bandung, Indonesia"
+    }
+  ],
+  "writing": [],
+  "awards": [],
+  "features": [],
+  "workExperience": [
+    {
+      "id": "QxR0XMwQSABO9eM9pZMy",
+      "year": "2024 — Now",
+      "heading": "UI/UX Designer at PT Neuronworks Indonesia",
+      "url": "https://www.neuronworks.co.id/",
+      "collaborators": [],
+      "description": "\\- Conducting research to prototyping process for revamp Starclick One (SCONE) products by PT Telkom Indonesia (Persero) Tbk\n\n\\- Create an application theme that will be used by other programmers using front-end technology\n\n\\- Assist in the implementation of design standardization for companies and clients\n\n\\- Product implementation in the Front-End Development",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "UI/UX Designer",
+      "company": "PT Neuronworks Indonesia",
+      "location": "Bandung"
+    },
+    {
+      "id": "rfnI3JNfWBAO6ym1kSm5",
+      "year": "2023 — Now",
+      "heading": "Freelance UX/UI Designer at Upwork",
+      "url": "https://www.upwork.com/freelancers/~01c75d8b7b914aa93d",
+      "collaborators": [],
+      "description": "* Create an existing design or revamp design to meet client needs\n* Ensuring the quality and efficiency of communication is maintained\n* Suggest improvements to design and performance to clients\n* Use design concepts into functional prototypes to meet client expectations",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1440,
+          "height": 1392,
+          "url": "/content/media/Freelance-UXUI-Designer-at-Upwork-1.png"
+        },
+        {
+          "type": "image",
+          "width": 1920,
+          "height": 1420,
+          "url": "/content/media/Freelance-UXUI-Designer-at-Upwork-2.png"
+        },
+        {
+          "type": "image",
+          "width": 2731,
+          "height": 1392,
+          "url": "/content/media/Freelance-UXUI-Designer-at-Upwork-3.png"
+        }
+      ],
+      "type": "workExperience",
+      "title": "Freelance UX/UI Designer",
+      "company": "Upwork",
+      "location": "Remote"
+    },
+    {
+      "id": "1YBD5p03BPbUa6kg7aBH",
+      "year": "2023 — 2024",
+      "heading": "Freelance Design Creator at Great Playbook Asia",
+      "url": "https://www.makersventure.capital/",
+      "collaborators": [],
+      "description": "* Plan content ideas and schedule them for all Framer Indonesia social media.\n\n* Create designs according to scheduling.\n\n* Design a company brand guideline.\n\n* Prepare material designs for the purposes or according to user requests",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 2160,
+          "height": 2700,
+          "url": "/content/media/Freelance-Design-Creator-at-Great-Playbook-Asia-1.png"
+        },
+        {
+          "type": "image",
+          "width": 3240,
+          "height": 5760,
+          "url": "/content/media/Freelance-Design-Creator-at-Great-Playbook-Asia-2.png"
+        }
+      ],
+      "type": "workExperience",
+      "title": "Freelance Design Creator",
+      "company": "Great Playbook Asia",
+      "location": "Remote"
+    },
+    {
+      "id": "iEiBNCPqvfiQ0N4Qfexr",
+      "year": "2022 — 2023",
+      "heading": "Senior Graphic Designer at MTLAB",
+      "url": "http://mtlab.id",
+      "collaborators": [],
+      "description": "* Create Official logo for the company\n* Setting up design needs for the company and client company\n* Create motion graphic needs if any client company needs\n* Handling product photos\n* Edit video ads",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1920,
+          "height": 1080,
+          "url": "/content/media/Senior-Graphic-Designer-at-MTLAB-1.png"
+        },
+        {
+          "type": "image",
+          "width": 1920,
+          "height": 1080,
+          "url": "/content/media/Senior-Graphic-Designer-at-MTLAB-2.png"
+        },
+        {
+          "type": "image",
+          "width": 3579,
+          "height": 2551,
+          "url": "/content/media/Senior-Graphic-Designer-at-MTLAB-3.png"
+        }
+      ],
+      "type": "workExperience",
+      "title": "Senior Graphic Designer",
+      "company": "MTLAB",
+      "location": "Subang, Indonesia"
+    }
+  ],
+  "volunteering": [
+    {
+      "id": "3oSHGCCYzYPSkK6YZCL2",
+      "year": "2023 — Now",
+      "heading": "Framer INA Friend at Framer Indonesia",
+      "url": "http://framerina.org",
+      "collaborators": [],
+      "description": "- Explain to the public what Framer is through social media content\n- Encourage people to join community activities\n- Create digital products such as classes, website templates and e-books.",
+      "attachments": [],
+      "type": "volunteering",
+      "title": "Framer INA Friend",
+      "organization": "Framer Indonesia",
+      "location": null
+    },
+    {
+      "id": "TnuXKlGy40w2HbJAFkYi",
+      "year": "2021 — 2022",
+      "heading": "Designer Lead at University Festival Subang",
+      "url": "https://instagram.com/unifestsubang?igshid=MzRlODBiNWFlZA==",
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "volunteering",
+      "title": "Designer Lead",
+      "organization": "University Festival Subang",
+      "location": "Subang, Indonesia"
+    },
+    {
+      "id": "WDllwneA2zHOsYjg109u",
+      "year": "2022 — 2022",
+      "heading": "Designer Lead at Pasanggiri Mojang Jajaka Subang",
+      "url": null,
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "volunteering",
+      "title": "Designer Lead",
+      "organization": "Pasanggiri Mojang Jajaka Subang",
+      "location": "Subang, Indonesia"
+    },
+    {
+      "id": "wcxuflJZ1S12vEjmPf9q",
+      "year": "2021 — 2021",
+      "heading": "Program and Technical Lead at Sinema Pendidikan UKMF Satu Layar UPI",
+      "url": "https://youtube.com/@ukmfilmsatulayarupi4343",
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "volunteering",
+      "title": "Program and Technical Lead",
+      "organization": "Sinema Pendidikan UKMF Satu Layar UPI",
+      "location": "Bandung, Indonesia"
+    },
+    {
+      "id": "ANSXxePC0ADCqJNbVi2h",
+      "year": "2019 — 2019",
+      "heading": "Exhibition Manager at Kota Kata Kita",
+      "url": "https://youtu.be/X3jE4NbRF_Q",
+      "collaborators": [],
+      "description": null,
+      "attachments": [],
+      "type": "volunteering",
+      "title": "Exhibition Manager",
+      "organization": "Kota Kata Kita",
+      "location": "Bandung, Indonesia"
+    }
+  ],
+  "education": [
+    {
+      "id": "u2nhzpYyF0vo2bXwErll",
+      "year": "2019 — 2023",
+      "heading": "Bachelor of Arts at Universitas Pendidikan Indonesia",
+      "url": "https://www.upi.edu/",
+      "collaborators": [],
+      "description": "Throughout my academic journey, I was a recipient of a full scholarship from the Bidikmisi Program for four years, enabling me to fully immerse myself in honing my talents in the film industry. Furthermore, I actively participated in various campus extracurricular activities and successfully created a diverse range of films, including short films, documentaries, and experimental projects. This combination of academic excellence and hands-on experience has equipped me with strong skills and a profound understanding of the world of filmmaking.",
+      "attachments": [],
+      "type": "education",
+      "degree": "Bachelor of Arts",
+      "school": "Universitas Pendidikan Indonesia",
+      "location": "Bandung, Indonesia"
+    }
+  ],
+  "certifications": [],
+  "contact": [
+    {
+      "id": "LSpVTXTzNydL0uOMHNoC",
+      "platform": "Email",
+      "handle": "alifiahamzah@gmail.com",
+      "url": "mailto:alifiahamzah@gmail.com"
+    }
+  ],
+  "allCollections": [
+    {
+      "name": "Projects",
+      "items": [
+        {
+          "id": "wZAVVOTeUC6u2tPrtXGl",
+          "year": "2024",
+          "heading": "wzard website at PT Wzard Education Technology",
+          "url": "http://wzard.co",
+          "collaborators": [],
+          "description": "",
+          "attachments": [],
+          "type": "project",
+          "title": "wzard website",
+          "company": "PT Wzard Education Technology"
+        },
+        {
+          "id": "y73CLkHfG9Ve7ekkFanO",
+          "year": "2023",
+          "heading": "ampd Intelligence at ampd",
+          "url": "https://www.ampd.io/ampd-intelligence",
+          "collaborators": [],
+          "description": "",
+          "attachments": [],
+          "type": "project",
+          "title": "ampd Intelligence",
+          "company": "ampd"
+        },
+        {
+          "id": "eypyXsUoiyD2Wrb2rxVY",
+          "year": "2023",
+          "heading": "Redesign Kangamoon Landingpage at Kangamoon Project",
+          "url": "https://kangamoon.com/",
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "project",
+          "title": "Redesign Kangamoon Landingpage",
+          "company": "Kangamoon Project"
+        },
+        {
+          "id": "FumKIs6xPy8E0eaYbNQa",
+          "year": "2023",
+          "heading": "Garden Villa Landing Page at Arumaya Residence",
+          "url": "https://astralandindonesia.co.id/en/project/arumaya-residences",
+          "collaborators": [],
+          "description": "",
+          "attachments": [],
+          "type": "project",
+          "title": "Garden Villa Landing Page",
+          "company": "Arumaya Residence"
+        },
+        {
+          "id": "5AU5Yr51PgMTcaUPUIFY",
+          "year": "2023",
+          "heading": "Landing Page Design at Rumah Print Sublim",
+          "url": "http://rumahprintsublim.id",
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "project",
+          "title": "Landing Page Design",
+          "company": "Rumah Print Sublim"
+        },
+        {
+          "id": "d489YasKLjuflDrqNmcx",
+          "year": "2022",
+          "heading": "Digital Agency Website at MTLAB By Teknologi Mudah Terhubung",
+          "url": "http://mtlab.id",
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "project",
+          "title": "Digital Agency Website",
+          "company": "MTLAB By Teknologi Mudah Terhubung"
+        },
+        {
+          "id": "k4s5Ug26Iy1tsGxEUgYk",
+          "year": "2022",
+          "heading": "OneEV Mobile Apps at PT. Andalan Transportasi Mandiri",
+          "url": null,
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "project",
+          "title": "OneEV Mobile Apps",
+          "company": "PT. Andalan Transportasi Mandiri"
+        },
+        {
+          "id": "23r3UiWxlhZ0H7Vi4IDj",
+          "year": "2021",
+          "heading": "UCSI Food Order Meal Apps",
+          "url": null,
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "project",
+          "title": "UCSI Food Order Meal Apps",
+          "company": null
+        }
+      ]
+    },
+    {
+      "name": "Side Projects",
+      "items": [
+        {
+          "id": "l7Uzl5hQlCfrUCMxb7Kl",
+          "year": "2023",
+          "heading": "Practice at Framer Indonesia",
+          "url": "https://practice.framer.wiki/",
+          "collaborators": [],
+          "description": "Practice is where someone takes on a challenge to create a website with Framer, there is a task in each challenge for the challenger to complete.",
+          "attachments": [],
+          "type": "sideProject",
+          "title": "Practice",
+          "company": "Framer Indonesia"
+        }
+      ]
+    },
+    {
+      "name": "Speaking",
+      "items": [
+        {
+          "id": "JaMwB16mgCICSTRNhHyY",
+          "year": "2023",
+          "heading": "Road to Framer Meetup Indonesia 2023 at Framer Campus X ESD Laboratory",
+          "url": "http://linkedin.com/company/esd-laboratory/",
+          "collaborators": [],
+          "description": "Introduce about the community as well as the big events that will take place and hold challenges using Framer.",
+          "attachments": [],
+          "type": "talk",
+          "title": "Road to Framer Meetup Indonesia 2023",
+          "event": "Framer Campus X ESD Laboratory",
+          "location": "Bandung, Indonesia"
+        },
+        {
+          "id": "PA388JQIy8m0XbmKShMK",
+          "year": "2023",
+          "heading": "What is Framer at Framer Indonesia",
+          "url": "http://framerina.org",
+          "collaborators": [],
+          "description": "I held an Instagram live through @framerinaorg account and talked about framers from a UI/UX Designer point of view.",
+          "attachments": [],
+          "type": "talk",
+          "title": "What is Framer",
+          "event": "Framer Indonesia",
+          "location": "Bandung, Indonesia"
+        }
+      ]
+    },
+    {
+      "name": "Work Experience",
+      "items": [
+        {
+          "id": "QxR0XMwQSABO9eM9pZMy",
+          "year": "2024 — Now",
+          "heading": "UI/UX Designer at PT Neuronworks Indonesia",
+          "url": "https://www.neuronworks.co.id/",
+          "collaborators": [],
+          "description": "\\- Conducting research to prototyping process for revamp Starclick One (SCONE) products by PT Telkom Indonesia (Persero) Tbk\n\n\\- Create an application theme that will be used by other programmers using front-end technology\n\n\\- Assist in the implementation of design standardization for companies and clients\n\n\\- Product implementation in the Front-End Development",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "UI/UX Designer",
+          "company": "PT Neuronworks Indonesia",
+          "location": "Bandung"
+        },
+        {
+          "id": "rfnI3JNfWBAO6ym1kSm5",
+          "year": "2023 — Now",
+          "heading": "Freelance UX/UI Designer at Upwork",
+          "url": "https://www.upwork.com/freelancers/~01c75d8b7b914aa93d",
+          "collaborators": [],
+          "description": "* Create an existing design or revamp design to meet client needs\n* Ensuring the quality and efficiency of communication is maintained\n* Suggest improvements to design and performance to clients\n* Use design concepts into functional prototypes to meet client expectations",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1440,
+              "height": 1392,
+              "url": "/content/media/Freelance-UXUI-Designer-at-Upwork-1.png"
+            },
+            {
+              "type": "image",
+              "width": 1920,
+              "height": 1420,
+              "url": "/content/media/Freelance-UXUI-Designer-at-Upwork-2.png"
+            },
+            {
+              "type": "image",
+              "width": 2731,
+              "height": 1392,
+              "url": "/content/media/Freelance-UXUI-Designer-at-Upwork-3.png"
+            }
+          ],
+          "type": "workExperience",
+          "title": "Freelance UX/UI Designer",
+          "company": "Upwork",
+          "location": "Remote"
+        },
+        {
+          "id": "1YBD5p03BPbUa6kg7aBH",
+          "year": "2023 — 2024",
+          "heading": "Freelance Design Creator at Great Playbook Asia",
+          "url": "https://www.makersventure.capital/",
+          "collaborators": [],
+          "description": "* Plan content ideas and schedule them for all Framer Indonesia social media.\n\n* Create designs according to scheduling.\n\n* Design a company brand guideline.\n\n* Prepare material designs for the purposes or according to user requests",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 2160,
+              "height": 2700,
+              "url": "/content/media/Freelance-Design-Creator-at-Great-Playbook-Asia-1.png"
+            },
+            {
+              "type": "image",
+              "width": 3240,
+              "height": 5760,
+              "url": "/content/media/Freelance-Design-Creator-at-Great-Playbook-Asia-2.png"
+            }
+          ],
+          "type": "workExperience",
+          "title": "Freelance Design Creator",
+          "company": "Great Playbook Asia",
+          "location": "Remote"
+        },
+        {
+          "id": "iEiBNCPqvfiQ0N4Qfexr",
+          "year": "2022 — 2023",
+          "heading": "Senior Graphic Designer at MTLAB",
+          "url": "http://mtlab.id",
+          "collaborators": [],
+          "description": "* Create Official logo for the company\n* Setting up design needs for the company and client company\n* Create motion graphic needs if any client company needs\n* Handling product photos\n* Edit video ads",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1920,
+              "height": 1080,
+              "url": "/content/media/Senior-Graphic-Designer-at-MTLAB-1.png"
+            },
+            {
+              "type": "image",
+              "width": 1920,
+              "height": 1080,
+              "url": "/content/media/Senior-Graphic-Designer-at-MTLAB-2.png"
+            },
+            {
+              "type": "image",
+              "width": 3579,
+              "height": 2551,
+              "url": "/content/media/Senior-Graphic-Designer-at-MTLAB-3.png"
+            }
+          ],
+          "type": "workExperience",
+          "title": "Senior Graphic Designer",
+          "company": "MTLAB",
+          "location": "Subang, Indonesia"
+        }
+      ]
+    },
+    {
+      "name": "Volunteering",
+      "items": [
+        {
+          "id": "3oSHGCCYzYPSkK6YZCL2",
+          "year": "2023 — Now",
+          "heading": "Framer INA Friend at Framer Indonesia",
+          "url": "http://framerina.org",
+          "collaborators": [],
+          "description": "- Explain to the public what Framer is through social media content\n- Encourage people to join community activities\n- Create digital products such as classes, website templates and e-books.",
+          "attachments": [],
+          "type": "volunteering",
+          "title": "Framer INA Friend",
+          "organization": "Framer Indonesia",
+          "location": null
+        },
+        {
+          "id": "TnuXKlGy40w2HbJAFkYi",
+          "year": "2021 — 2022",
+          "heading": "Designer Lead at University Festival Subang",
+          "url": "https://instagram.com/unifestsubang?igshid=MzRlODBiNWFlZA==",
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "volunteering",
+          "title": "Designer Lead",
+          "organization": "University Festival Subang",
+          "location": "Subang, Indonesia"
+        },
+        {
+          "id": "WDllwneA2zHOsYjg109u",
+          "year": "2022 — 2022",
+          "heading": "Designer Lead at Pasanggiri Mojang Jajaka Subang",
+          "url": null,
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "volunteering",
+          "title": "Designer Lead",
+          "organization": "Pasanggiri Mojang Jajaka Subang",
+          "location": "Subang, Indonesia"
+        },
+        {
+          "id": "wcxuflJZ1S12vEjmPf9q",
+          "year": "2021 — 2021",
+          "heading": "Program and Technical Lead at Sinema Pendidikan UKMF Satu Layar UPI",
+          "url": "https://youtube.com/@ukmfilmsatulayarupi4343",
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "volunteering",
+          "title": "Program and Technical Lead",
+          "organization": "Sinema Pendidikan UKMF Satu Layar UPI",
+          "location": "Bandung, Indonesia"
+        },
+        {
+          "id": "ANSXxePC0ADCqJNbVi2h",
+          "year": "2019 — 2019",
+          "heading": "Exhibition Manager at Kota Kata Kita",
+          "url": "https://youtu.be/X3jE4NbRF_Q",
+          "collaborators": [],
+          "description": null,
+          "attachments": [],
+          "type": "volunteering",
+          "title": "Exhibition Manager",
+          "organization": "Kota Kata Kita",
+          "location": "Bandung, Indonesia"
+        }
+      ]
+    },
+    {
+      "name": "Education",
+      "items": [
+        {
+          "id": "u2nhzpYyF0vo2bXwErll",
+          "year": "2019 — 2023",
+          "heading": "Bachelor of Arts at Universitas Pendidikan Indonesia",
+          "url": "https://www.upi.edu/",
+          "collaborators": [],
+          "description": "Throughout my academic journey, I was a recipient of a full scholarship from the Bidikmisi Program for four years, enabling me to fully immerse myself in honing my talents in the film industry. Furthermore, I actively participated in various campus extracurricular activities and successfully created a diverse range of films, including short films, documentaries, and experimental projects. This combination of academic excellence and hands-on experience has equipped me with strong skills and a profound understanding of the world of filmmaking.",
+          "attachments": [],
+          "type": "education",
+          "degree": "Bachelor of Arts",
+          "school": "Universitas Pendidikan Indonesia",
+          "location": "Bandung, Indonesia"
+        }
+      ]
+    },
+    {
+      "name": "Contact",
+      "items": [
+        {
+          "id": "LSpVTXTzNydL0uOMHNoC",
+          "platform": "Email",
+          "handle": "alifiahamzah@gmail.com",
+          "url": "mailto:alifiahamzah@gmail.com"
+        }
+      ]
+    }
+  ]
+}
