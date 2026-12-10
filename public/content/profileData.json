@@ -1,23 +1,34 @@
 {
   "general": {
-    "profilePhoto": "/content/media/profilePhoto.jpg",
+    "profilePhoto": "/content/media/profilePhoto.png",
     "username": "hamzahalifia",
     "displayName": "Alifia Hamzah",
-    "profession": "UI/UX Designer",
+    "profession": "Product Designer",
     "location": "Indonesia",
     "pronouns": "He/Him",
-    "byline": "UI/UX Designer in Indonesia, He/Him",
-    "website": "http://laminas.framer.ai",
-    "websiteURL": "http://laminas.framer.ai",
-    "about": "A designer who focuses on the functionality of a product!",
+    "byline": "B2B Product Designer in Indonesia, He/Him",
+    "website": "https://hamzah.design",
+    "websiteURL": "https://hamzah.design",
+    "about": "Helping companies build scalable enterprise tools with a story-data approach",
     "status": {
       "text": "Open for project!",
-      "emoji": "🤩",
-      "timestamp": "2023-10-30T02:44:41.241Z"
+      "emoji": "🤩"
     },
     "sectionOrder": null
   },
   "projects": [
+    {
+      "id": "amigosOnlineReservation2026",
+      "year": "2026",
+      "heading": "Online Reservation System at PT Amigos Mulia Indonesia",
+      "url": "https://amigosgroup.co.id",
+      "collaborators": [],
+      "description": "",
+      "attachments": [],
+      "type": "project",
+      "title": "Online Reservation System",
+      "company": "PT Amigos Mulia Indonesia"
+    },
     {
       "id": "wZAVVOTeUC6u2tPrtXGl",
       "year": "2024",
@@ -117,6 +128,30 @@
   ],
   "sideProjects": [
     {
+      "id": "theCatalystTeam2026",
+      "year": "2026 — Now",
+      "heading": "The Catalyst Team",
+      "url": null,
+      "collaborators": [],
+      "description": "A software development solution partner helping businesses design, build, and scale reliable digital products tailored to their operational needs.",
+      "attachments": [],
+      "type": "sideProject",
+      "title": "The Catalyst Team",
+      "company": null
+    },
+    {
+      "id": "onfireStudios2026",
+      "year": "2026 — Now",
+      "heading": "Onfire Studios",
+      "url": null,
+      "collaborators": [],
+      "description": "A digital design studio crafting ready-to-use creative assets and templates, including website templates, Figma UI kits, Webflow and Framer templates, illustrations, fonts, and more.",
+      "attachments": [],
+      "type": "sideProject",
+      "title": "Onfire Studios",
+      "company": null
+    },
+    {
       "id": "l7Uzl5hQlCfrUCMxb7Kl",
       "year": "2023",
       "heading": "Practice at Framer Indonesia",
@@ -131,6 +166,44 @@
   ],
   "exhibitions": [],
   "talks": [
+    {
+      "id": "plnCorporateBootcamp2026",
+      "year": "2026",
+      "heading": "Corporate Bootcamp UI/UX Design for Human Resource Division at PT PLN Persero Tbk",
+      "url": null,
+      "collaborators": [],
+      "description": "",
+      "attachments": [
+        {
+          "type": "image",
+          "width": 1920,
+          "height": 1080,
+          "url": "/content/media/speaking-pln-1.jpg"
+        },
+        {
+          "type": "image",
+          "width": 2752,
+          "height": 1536,
+          "url": "/content/media/speaking-pln-2.jpg"
+        },
+        {
+          "type": "image",
+          "width": 2752,
+          "height": 1536,
+          "url": "/content/media/speaking-pln-3.jpg"
+        },
+        {
+          "type": "image",
+          "width": 1920,
+          "height": 1080,
+          "url": "/content/media/speaking-pln-4.png"
+        }
+      ],
+      "type": "talk",
+      "title": "Corporate Bootcamp UI/UX Design for Human Resource Division",
+      "event": "PT PLN Persero Tbk",
+      "location": "Jakarta, Indonesia"
+    },
     {
       "id": "JaMwB16mgCICSTRNhHyY",
       "year": "2023",
@@ -163,8 +236,34 @@
   "features": [],
   "workExperience": [
     {
+      "id": "paperPillarUiDesigner2026",
+      "year": "2026 — Now",
+      "heading": "UI Designer at Paper Pillar",
+      "url": null,
+      "collaborators": [],
+      "description": "",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "UI Designer",
+      "company": "Paper Pillar",
+      "location": "Remote"
+    },
+    {
+      "id": "bcaUiDesigner2026",
+      "year": "2026 — Now",
+      "heading": "UI Designer at PT Bank Central Asia Tbk",
+      "url": null,
+      "collaborators": [],
+      "description": "",
+      "attachments": [],
+      "type": "workExperience",
+      "title": "UI Designer",
+      "company": "PT Bank Central Asia Tbk",
+      "location": "Remote"
+    },
+    {
       "id": "QxR0XMwQSABO9eM9pZMy",
-      "year": "2024 — Now",
+      "year": "2024 — 2026",
       "heading": "UI/UX Designer at PT Neuronworks Indonesia",
       "url": "https://www.neuronworks.co.id/",
       "collaborators": [],
@@ -362,6 +461,18 @@
       "name": "Projects",
       "items": [
         {
+          "id": "amigosOnlineReservation2026",
+          "year": "2026",
+          "heading": "Online Reservation System at PT Amigos Mulia Indonesia",
+          "url": "https://amigosgroup.co.id",
+          "collaborators": [],
+          "description": "",
+          "attachments": [],
+          "type": "project",
+          "title": "Online Reservation System",
+          "company": "PT Amigos Mulia Indonesia"
+        },
+        {
           "id": "wZAVVOTeUC6u2tPrtXGl",
           "year": "2024",
           "heading": "wzard website at PT Wzard Education Technology",
@@ -460,8 +571,32 @@
       ]
     },
     {
-      "name": "Side Projects",
+      "name": "Build with Partner",
       "items": [
+        {
+          "id": "theCatalystTeam2026",
+          "year": "2026 — Now",
+          "heading": "The Catalyst Team",
+          "url": null,
+          "collaborators": [],
+          "description": "A software development solution partner helping businesses design, build, and scale reliable digital products tailored to their operational needs.",
+          "attachments": [],
+          "type": "sideProject",
+          "title": "The Catalyst Team",
+          "company": null
+        },
+        {
+          "id": "onfireStudios2026",
+          "year": "2026 — Now",
+          "heading": "Onfire Studios",
+          "url": null,
+          "collaborators": [],
+          "description": "A digital design studio crafting ready-to-use creative assets and templates, including website templates, Figma UI kits, Webflow and Framer templates, illustrations, fonts, and more.",
+          "attachments": [],
+          "type": "sideProject",
+          "title": "Onfire Studios",
+          "company": null
+        },
         {
           "id": "l7Uzl5hQlCfrUCMxb7Kl",
           "year": "2023",
@@ -479,6 +614,44 @@
     {
       "name": "Speaking",
       "items": [
+        {
+          "id": "plnCorporateBootcamp2026",
+          "year": "2026",
+          "heading": "Corporate Bootcamp UI/UX Design for Human Resource Division at PT PLN Persero Tbk",
+          "url": null,
+          "collaborators": [],
+          "description": "",
+          "attachments": [
+            {
+              "type": "image",
+              "width": 1920,
+              "height": 1080,
+              "url": "/content/media/speaking-pln-1.jpg"
+            },
+            {
+              "type": "image",
+              "width": 2752,
+              "height": 1536,
+              "url": "/content/media/speaking-pln-2.jpg"
+            },
+            {
+              "type": "image",
+              "width": 2752,
+              "height": 1536,
+              "url": "/content/media/speaking-pln-3.jpg"
+            },
+            {
+              "type": "image",
+              "width": 1920,
+              "height": 1080,
+              "url": "/content/media/speaking-pln-4.png"
+            }
+          ],
+          "type": "talk",
+          "title": "Corporate Bootcamp UI/UX Design for Human Resource Division",
+          "event": "PT PLN Persero Tbk",
+          "location": "Jakarta, Indonesia"
+        },
         {
           "id": "JaMwB16mgCICSTRNhHyY",
           "year": "2023",
@@ -511,8 +684,34 @@
       "name": "Work Experience",
       "items": [
         {
+          "id": "paperPillarUiDesigner2026",
+          "year": "2026 — Now",
+          "heading": "UI Designer at Paper Pillar",
+          "url": null,
+          "collaborators": [],
+          "description": "",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "UI Designer",
+          "company": "Paper Pillar",
+          "location": "Remote"
+        },
+        {
+          "id": "bcaUiDesigner2026",
+          "year": "2026 — Now",
+          "heading": "UI Designer at PT Bank Central Asia Tbk",
+          "url": null,
+          "collaborators": [],
+          "description": "",
+          "attachments": [],
+          "type": "workExperience",
+          "title": "UI Designer",
+          "company": "PT Bank Central Asia Tbk",
+          "location": "Remote"
+        },
+        {
           "id": "QxR0XMwQSABO9eM9pZMy",
-          "year": "2024 — Now",
+          "year": "2024 — 2026",
           "heading": "UI/UX Designer at PT Neuronworks Indonesia",
           "url": "https://www.neuronworks.co.id/",
           "collaborators": [],

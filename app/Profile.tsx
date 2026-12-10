@@ -20,8 +20,18 @@ const Profile: React.FC<ProfileProps> = ({
           <h1>{cv.general.displayName}</h1>
           <div className={styles.byline}>{cv.general.byline}</div>
           {cv.general.website ?
-            <a className={styles.website}>{cv.general.website}</a>
+            <a className={styles.website} href={cv.general.websiteURL || cv.general.website} target="_blank" rel="noopener noreferrer">{cv.general.website}</a>
           : null}
+          {cv.general.status?.text || cv.general.status?.emoji ? (
+            <div className={styles.status}>
+              {cv.general.status.emoji ? (
+                <span className={styles.statusEmoji}>{cv.general.status.emoji}</span>
+              ) : null}
+              {cv.general.status.text ? (
+                <span>{cv.general.status.text}</span>
+              ) : null}
+            </div>
+          ) : null}
         </div>
       </div>
 
