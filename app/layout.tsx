@@ -9,6 +9,13 @@ export async function generateMetadata(): Promise<Metadata> {
   return {
     title: cv.general.displayName,
     description: cv.general.byline || '',
+    icons: cv.general.profilePhoto
+      ? {
+          icon: cv.general.profilePhoto,
+          shortcut: cv.general.profilePhoto,
+          apple: cv.general.profilePhoto,
+        }
+      : undefined,
   };
 }
 
