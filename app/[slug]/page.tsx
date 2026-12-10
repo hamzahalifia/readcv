@@ -1,4 +1,5 @@
 import { promises as fs } from 'fs';
+import { notFound } from 'next/navigation';
 import CaseStudy from './CaseStudy';
 
 export default async function CaseStudyPage({
@@ -10,7 +11,12 @@ export default async function CaseStudyPage({
   const cv = JSON.parse(cvFile);
 
   const slug = (await params).slug;
-  const file = await fs.readFile(process.cwd() + `/public/content/${slug}.md`, 'utf8');
+  if (!/^[a-z0-9_-]+$/i.test(slug)) notFound();
+
+  const file = await fs.readFile(process.cwd() + `/public/content/${slug}.md`, 'utf8').catch((error: NodeJS.ErrnoException) => {
+    if (error.code === 'ENOENT') notFound();
+    throw error;
+  });
 
   return (
     <div>
