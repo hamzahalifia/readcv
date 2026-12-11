@@ -1,23 +1,38 @@
 import type { Metadata } from "next";
 import '@fontsource-variable/inter';
-import { promises as fs } from 'fs';
+import profileData from '../public/content/profileData.json';
+import { siteUrl } from './site-url';
 import "./globals.css";
 
-export async function generateMetadata(): Promise<Metadata> {
-  const file = await fs.readFile(process.cwd() + '/public/content/profileData.json', 'utf8');
-  const cv = JSON.parse(file);
-  return {
-    title: cv.general.displayName,
-    description: cv.general.byline || '',
-    icons: cv.general.profilePhoto
-      ? {
-          icon: cv.general.profilePhoto,
-          shortcut: cv.general.profilePhoto,
-          apple: cv.general.profilePhoto,
-        }
-      : undefined,
-  };
-}
+const { general } = profileData;
+const title = `${general.displayName} | B2B ${general.profession}`;
+const description = `${general.displayName} is a B2B product designer in ${general.location}. Explore his work on enterprise tools, experience, and speaking engagements.`;
+
+export const metadata: Metadata = {
+  metadataBase: siteUrl,
+  title,
+  description,
+  alternates: { canonical: '/' },
+  openGraph: {
+    type: 'website',
+    title,
+    description,
+    url: '/',
+    siteName: general.displayName,
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title,
+    description,
+  },
+  icons: general.profilePhoto
+    ? {
+        icon: general.profilePhoto,
+        shortcut: general.profilePhoto,
+        apple: general.profilePhoto,
+      }
+    : undefined,
+};
 
 export default function RootLayout({
   children,
